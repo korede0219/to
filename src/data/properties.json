@@ -1,0 +1,194 @@
+[
+  {
+    "id": "prop-1",
+    "title": "Ultra-Modern 5 Bedroom Fully Detached Duplex",
+    "price": 280000000,
+    "location": "Lekki Phase 1, Lekki",
+    "type": "Duplex",
+    "beds": 5,
+    "baths": 6,
+    "size": 450,
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Wi-Fi", "Parking", "Security", "Generator", "Swimming Pool", "Gym"],
+    "description": "Nestled in the prestigious neighborhood of Lekki Phase 1, this ultra-modern detached duplex represents the pinnacle of luxury living. Boasting high ceilings, custom-fitted light fixtures, and a fully equipped chef's kitchen, every detail has been masterfully designed. The master suite features a private balcony overlooking the pool, a walk-in closet, and a spa-like bathroom. Complete with smart home automation, high-speed security systems, and robust backup power systems.",
+    "status": "For Sale",
+    "isNew": true,
+    "isHot": true,
+    "coordinates": {
+      "lat": 6.4281,
+      "lng": 3.4219
+    }
+  },
+  {
+    "id": "prop-2",
+    "title": "Luxury 3 Bedroom Waterfront Apartment",
+    "price": 8500000,
+    "location": "Banana Island, Ikoyi",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 4,
+    "size": 280,
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Wi-Fi", "Parking", "Security", "Generator", "Swimming Pool"],
+    "description": "Experience breathtaking views of the Lagos lagoon from this high-floor luxury apartment located in Africa's most exclusive estate, Banana Island. It offers open-plan living, en-suite bedrooms, and pre-installed fiber-optic internet. The residential building features 24/7 armed security, an infinity swimming pool, underground parking, and a dedicated facility manager.",
+    "status": "For Rent",
+    "isNew": false,
+    "isHot": true,
+    "coordinates": {
+      "lat": 6.4522,
+      "lng": 3.4542
+    }
+  },
+  {
+    "id": "prop-3",
+    "title": "Premium Corporate Office Space",
+    "price": 450000000,
+    "location": "Adetokunbo Ademola, Victoria Island",
+    "type": "Commercial",
+    "beds": 0,
+    "baths": 6,
+    "size": 620,
+    "images": [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Wi-Fi", "Parking", "Security", "Generator"],
+    "description": "An excellent opportunity to position your corporate headquarters in the financial center of Victoria Island, Lagos. This expansive open-floor office space is designed with modern glass partitions, boardrooms, a server room, and executive offices. Featuring underground secure parking, bulletproof lobby access, 24/7 power, and fiber optic connectivity.",
+    "status": "For Sale",
+    "isNew": false,
+    "isHot": false,
+    "coordinates": {
+      "lat": 6.4259,
+      "lng": 3.4187
+    }
+  },
+  {
+    "id": "prop-4",
+    "title": "Charming 4 Bedroom Detached Bungalow",
+    "price": 120000000,
+    "location": "Ikeja GRA, Ikeja",
+    "type": "Bungalow",
+    "beds": 4,
+    "baths": 4,
+    "size": 350,
+    "images": [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Parking", "Security", "Generator", "Wi-Fi"],
+    "description": "A rare gem located in the serene, tree-lined streets of Ikeja GRA. This premium detached bungalow combines vintage warmth with modern conveniences. It sits on a large parcel of land, presenting ample room for landscaping or a guest chalets. Perfect for families looking for single-level living in a secure, quiet Mainland estate.",
+    "status": "For Sale",
+    "isNew": true,
+    "isHot": false,
+    "coordinates": {
+      "lat": 6.5812,
+      "lng": 3.3516
+    }
+  },
+  {
+    "id": "prop-5",
+    "title": "Cozy 2 Bedroom Serviced Apartment",
+    "price": 3200000,
+    "location": "Shitta, Surulere",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "size": 140,
+    "images": [
+      "https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Wi-Fi", "Parking", "Security", "Generator"],
+    "description": "Strategically located in the residential heart of Surulere, this serviced apartment is highly accessible and perfect for young professionals. It comes semi-furnished with a fitted kitchen, high-quality sanitary wares, and stable power backed by a central generator. Features secure gated security and a paved compound.",
+    "status": "For Rent",
+    "isNew": true,
+    "isHot": false,
+    "coordinates": {
+      "lat": 6.4975,
+      "lng": 3.3564
+    }
+  },
+  {
+    "id": "prop-6",
+    "title": "Stunning 4 Bedroom Semi-Detached Duplex",
+    "price": 175000000,
+    "location": "Orchid Road, Ajah",
+    "type": "Duplex",
+    "beds": 4,
+    "baths": 5,
+    "size": 320,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Wi-Fi", "Parking", "Security", "Generator", "Gym"],
+    "description": "Situated in a highly secure and serene residential estate off Orchid Road in Ajah, this contemporary 4-bedroom semi-detached duplex stands out. Features a spacious living area, premium vitrified tiles, all en-suite bedrooms, a fully fitted kitchen, and a master bedroom with a walk-in shower. Equipped with an industrial water treatment plant, surveillance cameras, and a dedicated playground for children.",
+    "status": "For Sale",
+    "isNew": true,
+    "isHot": true,
+    "coordinates": {
+      "lat": 6.4428,
+      "lng": 3.5358
+    }
+  },
+  {
+    "id": "prop-7",
+    "title": "Executive 4 Bedroom Duplex with Penthouse Terrace",
+    "price": 12000000,
+    "location": "Ikoyi Road, Ikoyi",
+    "type": "Duplex",
+    "beds": 4,
+    "baths": 5,
+    "size": 400,
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Wi-Fi", "Parking", "Security", "Generator", "Swimming Pool", "Gym"],
+    "description": "Live in high style in this luxury duplex with a private rooftop terrace located in Old Ikoyi. With sweeping views of the skyline, the property offers a state-of-the-art swimming pool, a fully fitted fitness center, and bulletproof security doors. All rooms are en-suite with walk-in closets and private mini-bars. The ideal choice for embassies, corporate leases, or high-net-worth individuals.",
+    "status": "For Rent",
+    "isNew": false,
+    "isHot": true,
+    "coordinates": {
+      "lat": 6.4533,
+      "lng": 3.4389
+    }
+  },
+  {
+    "id": "prop-8",
+    "title": "Elegant 3 Bedroom Bungalow",
+    "price": 85000000,
+    "location": "Sangotedo, Ajah",
+    "type": "Bungalow",
+    "beds": 3,
+    "baths": 3,
+    "size": 250,
+    "images": [
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "features": ["Parking", "Security", "Wi-Fi", "Generator"],
+    "description": "An elegant, well-designed 3 bedroom bungalow situated in a gated residential community in Sangotedo. The house features a spacious lounge, separate dining room, modern fitted kitchen, and all ensuite rooms. The compound is paved with interlocked stones, has parking space for 3 cars, and is equipped with clean water supply and standard security services.",
+    "status": "For Sale",
+    "isNew": false,
+    "isHot": false,
+    "coordinates": {
+      "lat": 6.4678,
+      "lng": 3.6021
+    }
+  }
+]

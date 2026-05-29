@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom scrollbar and aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+  border: 2px solid #f8fafc;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom styling variables and helpers */
+@theme {
+  --color-primary: #0F172A;     /* Deep Navy Slate-900 */
+  --color-secondary: #1E293B;   /* Medium Navy Slate-800 */
+  --color-accent-gold: #D4AF37; /* Premium Gold */
+  --color-accent-gold-hover: #B59410; /* Darker Gold */
+}
